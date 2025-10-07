@@ -21,25 +21,15 @@ const cards = [
     }
 ]
 
-const wrapper = document.getElementById('cards-wrapper');
+    const container = document.getElementById('cards');
 
-cards.forEach(card => {
-    const cardDiv = document.createElement('div');
-    cardDiv.classList.add('card');
-
-    const img = document.createElement('img');
-    img.src = card.img;     
-    img.alt = card.title;
-
-    const title = document.createElement('h3');
-    title.textContent = card.title;
-
-    const price = document.createElement('p');
-    price.textContent = card.price;
-
-    const button = document.createElement('button');
-    button.textContent = 'Купить';
-
-    cardDiv.append(img, title, price, button);
-    wrapper.appendChild(cardDiv);
-});
+   for(let i = 0; i < cards.length; i++) {
+    container.innerHTML += `
+    <div class="card">
+      <img src="${cards[i].img}" alt="${cards[i].title}">
+      <h3>${cards[i].title}</h3>
+      <p>${cards[i].price} сом</p>
+      <button>Купить</button>
+    </div>
+  `;
+   }

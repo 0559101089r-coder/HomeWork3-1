@@ -1,10 +1,11 @@
-#cards-wrapper {
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-    justify-content: center;
-    margin-top: 80px;
+.cards-container {
+  display: grid;
+  gap: 20px;    
+  display: flex;
+  justify-content: center;
+  
 }
+
 
 .card {
     border: 1px solid #ccc;
